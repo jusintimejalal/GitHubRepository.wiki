@@ -1,2 +1,3 @@
-side bar![alt](https://www/google.com)
+side bar
+[text](https://www.google.com)
 
